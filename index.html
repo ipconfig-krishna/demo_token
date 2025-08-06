@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Friendship day img</title>
+<link rel="icon" type="image/png" href="favicon.png" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background-color: #0d1117; /* fallback dark background */
+      overflow: hidden;
+    }
+    .frame-wrapper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .badge-blocker {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 60px;
+      background: linear-gradient(to bottom, transparent, #0d1117);
+      z-index: 10;
+    }
+  </style>
+</head>
+<script>
+  // Disable right click
+  document.addEventListener("contextmenu", (e) => e.preventDefault());
+
+  // Disable Ctrl+U, F12, Ctrl+Shift+I
+  document.onkeydown = function(e) {
+    if (e.ctrlKey && (e.key === "u" || e.key === "U")) return false;
+    if (e.key === "F12") return false;
+    if (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "i")) return false;
+    if (e.ctrlKey && e.shiftKey && (e.key === "J" || e.key === "j")) return false;
+    if (e.ctrlKey && e.key === "S") return false;
+  };
+</script>
+<body>
+<script>
+  // Disable right-click
+  document.addEventListener("contextmenu", (e) => e.preventDefault());
+
+  // Block key shortcuts
+  document.onkeydown = function (e) {
+    // Block Ctrl+U, Ctrl+Shift+I/J/C, Ctrl+S
+    if (e.ctrlKey && (e.key.toLowerCase() === 'u' || e.key.toLowerCase() === 's')) return false;
+    if (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(e.key.toLowerCase())) return false;
+
+    // Block F12
+    if (e.key === "F12") return false;
+  };
+</script>
+
+  <div class="frame-wrapper">
+    <iframe src="https://friendship-malware-link.lovable.app" id="myFrame"></iframe>
+    <div class="badge-blocker"></div>
+  </div>
+</body>
+</html>
